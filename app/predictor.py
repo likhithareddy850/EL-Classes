@@ -50,8 +50,8 @@ class TicketPredictor:
             raise ValueError("Ticket text cannot be empty.")
 
         start_time = time.perf_counter()
-                if self.model is None or self.featurizer is None:
-            return {
+            if self.model is None or self.featurizer is None:
+                return {
                 "predicted_queue": "General",
                 "confidence": 0.5,
                 "top_predictions": [
@@ -59,8 +59,7 @@ class TicketPredictor:
                 ],
                 "inference_latency_ms": 0.0,
                 "model_version": self.model_version,
-            }
-
+                }
         token_ids = self.featurizer.transform_one(text)
         input_ids, offsets = collate([token_ids])
 
