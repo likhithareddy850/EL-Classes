@@ -120,4 +120,4 @@ jobs:
           context: .
           push: true
           tags: |
-  ghcr.io/likhithareddy850/el-classes:latest
+                 ghcr.io/likhithareddy850/el-classes:latest
